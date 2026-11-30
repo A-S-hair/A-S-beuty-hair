@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A&amp;S beauty Hair</title>
+<meta name="description" content="Il canale WhatsApp di Alice e Samantha: consigli per capelli.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --base:#f8e9e2; --b1:#e0457b; --b2:#ff9a6b; --b3:#7cc7ea; --b4:#f4c76f;
+  --ink:#4a0a1e; --soft:#7d4a58; --strand:#ffffff;
+  --g1:rgba(255,255,255,.58); --g2:rgba(255,255,255,.22); --edge:rgba(255,255,255,.85); --edge2:rgba(255,255,255,.25);
+  --shadow:rgba(110,20,50,.22); --cta:#6e0f2c; --cta-ink:#fff;
+  --serif:"Gloock","Didot","Times New Roman",serif;
+  --sans:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --base:#150610; --b1:#c2185b; --b2:#e8573a; --b3:#2a7fb0; --b4:#b8842c;
+    --ink:#fdeee6; --soft:#d9b3b8; --strand:#ffd9c7;
+    --g1:rgba(255,255,255,.17); --g2:rgba(255,255,255,.05); --edge:rgba(255,255,255,.5); --edge2:rgba(255,255,255,.12);
+    --shadow:rgba(0,0,0,.5); --cta:#fdeee6; --cta-ink:#4a0a1e; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --base:#150610; --b1:#c2185b; --b2:#e8573a; --b3:#2a7fb0; --b4:#b8842c;
+  --ink:#fdeee6; --soft:#d9b3b8; --strand:#ffd9c7;
+  --g1:rgba(255,255,255,.17); --g2:rgba(255,255,255,.05); --edge:rgba(255,255,255,.5); --edge2:rgba(255,255,255,.12);
+  --shadow:rgba(0,0,0,.5); --cta:#fdeee6; --cta-ink:#4a0a1e; color-scheme:dark;
+}
+html{scroll-padding-top:5rem;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--base);color:var(--ink);font:400 1.05rem/1.55 var(--sans);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:12px}
+
+/* sfondo che il vetro deve rifrangere */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.bg i{position:absolute;border-radius:50%;filter:blur(40px);opacity:.9}
+.bg i:nth-child(1){width:46vw;height:46vw;left:-8vw;top:-10vw;background:var(--b1)}
+.bg i:nth-child(2){width:40vw;height:40vw;right:-6vw;top:8vh;background:var(--b3)}
+.bg i:nth-child(3){width:38vw;height:38vw;left:30vw;bottom:-14vw;background:var(--b2)}
+.bg i:nth-child(4){width:24vw;height:24vw;right:12vw;bottom:6vh;background:var(--b4)}
+@media (prefers-reduced-motion:no-preference){
+  .bg i{animation:drift 26s ease-in-out infinite alternate}
+  .bg i:nth-child(2){animation-duration:32s}.bg i:nth-child(3){animation-duration:38s}.bg i:nth-child(4){animation-duration:29s}
+}
+@keyframes drift{to{transform:translate(6vw,5vh) scale(1.12)}}
+
+/* vetro liquido */
+.glass{
+  position:relative;border-radius:30px;
+  background:linear-gradient(140deg,var(--g1),var(--g2));
+  -webkit-backdrop-filter:blur(26px) saturate(1.9) brightness(1.04);
+  backdrop-filter:blur(26px) saturate(1.9) brightness(1.04);
+  border:1px solid var(--edge2);
+  box-shadow:
+    inset 0 1.5px 0 var(--edge),
+    inset 1.5px 0 0 var(--edge2),
+    inset 0 -2px 6px var(--edge2),
+    inset 0 0 28px var(--edge2),
+    0 22px 44px -18px var(--shadow);
+  overflow:hidden;
+}
+.glass::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(320px circle at var(--mx,25%) var(--my,0%),var(--edge2),transparent 65%);
+  opacity:.9;
+}
+.glass>*{position:relative}
+
+.app{display:grid;gap:1rem;padding:1rem;max-width:90rem;margin:0 auto}
+@media(min-width:960px){.app{grid-template-columns:15rem 1fr;gap:1.25rem;padding:1.25rem}}
+
+/* barra laterale */
+.side{display:flex;align-items:center;gap:.5rem;padding:.6rem;border-radius:999px;position:sticky;top:calc(env(safe-area-inset-top,0px) + .5rem);z-index:5;overflow-x:auto}
+.side .logo{font:400 1.5rem/1 var(--serif);padding:.2rem .8rem;white-space:nowrap}
+.side nav{display:flex;gap:.25rem}
+.side nav a{padding:.55rem 1rem;border-radius:999px;text-decoration:none;font-weight:500;white-space:nowrap;color:var(--soft)}
+.side nav a:hover,.side nav a.on{background:var(--g1);color:var(--ink);box-shadow:inset 0 1px 0 var(--edge)}
+@media(min-width:960px){
+  .side{flex-direction:column;align-items:stretch;border-radius:30px;padding:1.25rem;height:calc(100vh - 2.5rem);top:1.25rem;overflow:hidden}
+  .side .logo{font-size:2.6rem;padding:.2rem .4rem 1.5rem;line-height:.9}
+  .side .logo small{display:block;font:500 .9rem/1.3 var(--sans);color:var(--soft);margin-top:.5rem;letter-spacing:0}
+  .side nav{flex-direction:column}
+  .side nav a{border-radius:16px}
+  .side .emoji{margin-top:auto;font-size:1.4rem;letter-spacing:.2rem;padding:.4rem}
+}
+.side .logo small,.side .emoji{display:none}
+@media(min-width:960px){.side .logo small{display:block}.side .emoji{display:block}}
+
+/* griglia dashboard */
+.grid{display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:960px){
+  .grid{gap:1.25rem;grid-template-columns:repeat(4,1fr);
+    grid-template-areas:"hero hero hero tips" "hero hero hero how" "alice samantha faq faq" "steps steps faq faq" "avvento avvento avvento avvento" "join join join join"}
+  #hero{grid-area:hero}#avvento{grid-area:avvento}#how{grid-area:how}#faq{grid-area:faq}#tips{grid-area:tips}#alice{grid-area:alice}#samantha{grid-area:samantha}#steps{grid-area:steps}#join{grid-area:join}
+}
+.tile{padding:1.6rem}
+.label{margin:0 0 .75rem;font-weight:600;font-size:.95rem;color:var(--soft)}
+
+#hero{min-height:26rem;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem}
+#hero svg{position:absolute;inset:0;width:100%;height:100%;color:var(--strand);opacity:.9}
+#hero svg path{fill:none;stroke:currentColor;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){#hero svg path{stroke-dashoffset:1;animation:draw 2.8s cubic-bezier(.5,.05,.2,1) forwards;animation-delay:calc(var(--i)*100ms)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+#hero h1{font:400 clamp(6rem,17vw,12.5rem)/.8 var(--serif);letter-spacing:-.045em;margin:0 0 .6rem -.03em}
+#hero p{margin:0 0 1.5rem;font:400 clamp(1.6rem,3.2vw,2.4rem)/1.05 var(--serif)}
+.btn{display:inline-block;align-self:flex-start;background:var(--cta);color:var(--cta-ink);text-decoration:none;font-weight:600;padding:.95rem 1.6rem;border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 22px -10px var(--shadow)}
+.btn:hover{transform:translateY(-1px)}
+
+#how ul{margin:0;padding:0;list-style:none;display:grid;gap:.7rem}
+#how li{padding-left:1.4rem;position:relative}
+#how li::before{content:"";position:absolute;left:0;top:.6em;width:.55rem;height:.55rem;border-radius:50%;background:var(--ink)}
+#faq details{border-top:1px solid var(--edge2);padding:.9rem 0}
+#faq details:first-of-type{border-top:0}
+#faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary::after{content:"+";font:400 1.4rem/1 var(--serif)}
+#faq details[open] summary::after{content:"–"}
+#faq details p{margin:.5rem 0 0;color:var(--soft)}
+.name{margin:0;color:var(--soft);font-weight:500}
+#tips .lead{font:400 1.7rem/1.1 var(--serif);margin:0 0 .9rem}
+.who{font:400 2.1rem/1 var(--serif);margin:0 0 .4rem}
+.role{margin:0;color:var(--soft);font-weight:500}
+#steps ol{margin:0;padding:0;list-style:none;display:grid;gap:.8rem;counter-reset:s}
+#steps li{counter-increment:s;display:flex;gap:.8rem;align-items:center}
+#steps li::before{content:counter(s);flex:none;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;font:400 1.1rem var(--serif);background:var(--g1);box-shadow:inset 0 1px 0 var(--edge)}
+#join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;padding:2.2rem}
+#join h2{font:400 clamp(2.2rem,5vw,4rem)/1 var(--serif);margin:0;max-width:14ch}
+
+#avvento{padding:1.6rem}
+.adv-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:1.4rem}
+.adv-head h2{font:400 clamp(2rem,4.5vw,3.4rem)/1 var(--serif);margin:0}
+.adv-note{margin:.5rem 0 0;color:var(--soft);max-width:40rem}
+.acct{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;font-weight:500}
+.btn2{font:600 1rem var(--sans);color:var(--ink);background:var(--g1);border:1px solid var(--edge2);border-radius:999px;padding:.7rem 1.2rem;cursor:pointer;box-shadow:inset 0 1px 0 var(--edge)}
+.btn2:hover{background:var(--g2)}
+.doors{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fill,minmax(5rem,1fr))}
+.door{aspect-ratio:1;border-radius:22px;border:1px solid var(--edge2);background:linear-gradient(140deg,var(--g1),var(--g2));box-shadow:inset 0 1.5px 0 var(--edge),0 10px 20px -12px var(--shadow);color:var(--ink);font:400 1.9rem/1 var(--serif);cursor:pointer;display:grid;place-items:center;position:relative}
+.door small{position:absolute;bottom:.35rem;font:600 .8rem var(--sans)}
+.door:disabled{cursor:not-allowed;opacity:.45}
+.door.open{background:var(--cta);color:var(--cta-ink)}
+.door:not(:disabled):hover{transform:translateY(-2px)}
+dialog.glass{position:fixed;border:1px solid var(--edge2);color:var(--ink);padding:1.7rem;width:min(30rem,calc(100vw - 2rem));background-color:color-mix(in srgb,var(--base) 62%,transparent)}
+dialog::backdrop{background:rgba(20,0,10,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+dialog h3{font:400 2rem/1 var(--serif);margin:0 0 1rem}
+dialog label{display:block;font-weight:600;margin-bottom:.9rem}
+dialog input{display:block;width:100%;margin-top:.35rem;padding:.8rem 1rem;border-radius:14px;border:1px solid var(--edge2);background:var(--g1);color:var(--ink);font:400 1rem var(--sans)}
+.fine{color:var(--soft);font-size:.92rem;margin:0 0 1rem}
+.plist{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;gap:.5rem}
+.sep{border:0;border-top:1px solid var(--edge2);margin:1.4rem 0}
+.tipnum{font:400 5rem/.9 var(--serif);margin:0 0 .3rem}
+.tiptext{font:400 1.45rem/1.3 var(--serif);margin:0 0 1.5rem}
+.row{display:flex;gap:.6rem;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<div class="app">
+  <aside class="side glass">
+    <div class="logo">A&amp;S<small>beauty Hair</small></div>
+    <nav aria-label="Sezioni">
+      <a href="#hero" class="on">Panoramica</a>
+      <a href="#tips">Il canale</a>
+      <a href="#alice">Chi siamo</a>
+      <a href="#avvento">Calendario</a>
+      <a href="#faq">Domande</a>
+      <a href="#steps">Come iscriversi</a>
+      <a href="#join">Iscriviti</a>
+    </nav>
+    <div class="emoji" aria-hidden="true">❄️⛄🎄🎅🎁</div>
+  </aside>
+
+  <main class="grid">
+    <section class="tile glass" id="hero">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="s"></svg>
+      <h1>A&amp;S</h1>
+      <p>beauty Hair</p>
+      <a class="btn" href="https://whatsapp.com/channel/0029Vb8XXbK4SpkKpN6RkP39" target="_blank" rel="noopener">Apri il canale WhatsApp</a>
+    </section>
+
+    <section class="tile glass" id="tips">
+      <p class="label">Il canale</p>
+      <p class="lead">Seguici per consigli per capelli.</p>
+      <p class="name">Canale WhatsApp “A&amp;S beauty Hair” di Alice e Samantha</p>
+    </section>
+
+    <section class="tile glass" id="how">
+      <p class="label">Come funziona</p>
+      <ul>
+        <li>È gratis</li>
+        <li>Il tuo numero resta privato: gli altri iscritti non lo vedono</li>
+        <li>Puoi silenziarlo o smettere di seguirlo quando vuoi</li>
+      </ul>
+    </section>
+
+    <section class="tile glass" id="alice">
+      <p class="label">Chi siamo</p>
+      <p class="who">Alice</p>
+      <p class="role">Proprietaria</p>
+    </section>
+
+    <section class="tile glass" id="samantha">
+      <p class="label">Chi siamo</p>
+      <p class="who">Samantha</p>
+      <p class="role">Amministratrice</p>
+    </section>
+
+    <section class="tile glass" id="steps">
+      <p class="label">Come iscriversi</p>
+      <ol>
+        <li>Tocca “Apri il canale WhatsApp”</li>
+        <li>Si apre WhatsApp sul canale</li>
+        <li>Premi “Segui”</li>
+      </ol>
+    </section>
+
+    <section class="tile glass" id="faq">
+      <p class="label">Domande</p>
+      <details open><summary>Serve WhatsApp?</summary><p>Sì. Il canale si segue dall’app WhatsApp, anche da computer con WhatsApp Web.</p></details>
+      <details><summary>Quanto costa?</summary><p>Niente: seguire il canale è gratuito.</p></details>
+      <details><summary>Gli altri iscritti vedono il mio numero?</summary><p>No. Nei canali gli iscritti non vedono i numeri degli altri.</p></details>
+      <details><summary>Posso rispondere ai messaggi?</summary><p>I canali sono a senso unico: Alice e Samantha scrivono, tu puoi reagire con un’emoji.</p></details>
+      <details><summary>Come smetto di seguire il canale?</summary><p>Apri il canale in WhatsApp e scegli di non seguirlo più dalle opzioni.</p></details>
+    </section>
+
+    <section class="tile glass" id="avvento">
+      <div class="adv-head">
+        <div>
+          <h2>Calendario dell’Avvento</h2>
+          <p class="adv-note" id="advNote"></p>
+        </div>
+        <div class="acct" id="acct"></div>
+      </div>
+      <div class="doors" id="doors"></div>
+    </section>
+
+    <section class="tile glass" id="join">
+      <h2>Ti iscrivi, vi vogliamo bene.</h2>
+      <a class="btn" href="https://whatsapp.com/channel/0029Vb8XXbK4SpkKpN6RkP39" target="_blank" rel="noopener">Entra nel canale</a>
+    </section>
+  </main>
+</div>
+
+<script>
+(function(){
+  var s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+  for(var i=0;i<15;i++){
+    var y=40+i*52,a=18+(i*7)%30,p=document.createElementNS(ns,'path');
+    p.setAttribute('d','M-60 '+y+' C 240 '+(y-a*3)+', 440 '+(y+a*3.4)+', 700 '+y+' S 1050 '+(y-a*3)+', 1260 '+(y+a));
+    p.setAttribute('pathLength','1');
+    p.setAttribute('stroke-width',(0.8+(i*37%14)/10).toFixed(1));
+    p.style.setProperty('--i',i);
+    p.style.opacity=(0.35+(i*13%10)/18).toFixed(2);
+    s.appendChild(p);
+  }
+  document.querySelectorAll('.glass').forEach(function(el){
+    el.addEventListener('pointermove',function(e){
+      var r=el.getBoundingClientRect();
+      el.style.setProperty('--mx',(e.clientX-r.left)+'px');
+      el.style.setProperty('--my',(e.clientY-r.top)+'px');
+    });
+  });
+  var links=document.querySelectorAll('.side nav a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          var id=e.target.id==='samantha'||e.target.id==='alice'?'alice':e.target.id==='how'?'tips':e.target.id;
+          links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+id)});
+        }
+      });
+    },{rootMargin:'-40% 0px -50% 0px'});
+    document.querySelectorAll('main section').forEach(function(sec){io.observe(sec)});
+  }
+})();
+</script>
+<dialog class="glass" id="tipDlg" aria-labelledby="tipNum">
+  <p class="label">Consiglio per i capelli</p>
+  <p class="tipnum" id="tipNum"></p>
+  <p class="tiptext" id="tipText"></p>
+  <div class="row"><button class="btn" type="button" id="tipClose">Chiudi</button></div>
+</dialog>
+
+<dialog class="glass" id="acctDlg" aria-labelledby="acctTitle">
+  <div id="existing">
+    <h3>Accedi</h3>
+    <ul class="plist" id="plist"></ul>
+    <hr class="sep">
+  </div>
+  <form id="newForm">
+    <h3 id="acctTitle">Crea account</h3>
+    <label>Nome<input name="n" required maxlength="30" autocomplete="given-name"></label>
+    <label>Email (facoltativa)<input name="e" type="email" maxlength="80" autocomplete="email"></label>
+    <p class="fine">Il profilo resta su questo dispositivo e ricorda le caselle che hai aperto.</p>
+    <div class="row">
+      <button class="btn" type="submit">Crea account</button>
+      <button class="btn2" type="button" id="acctClose">Chiudi</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  var TIPS=[
+    "Lava i capelli con acqua tiepida: l’acqua molto calda secca la cute e rende le lunghezze opache.",
+    "Freddo fuori e riscaldamento dentro seccano i capelli: una maschera nutriente a settimana fa la differenza.",
+    "Tampona i capelli con un asciugamano in microfibra o una vecchia t-shirt di cotone, senza strofinare.",
+    "Prima del phon metti sempre un termoprotettore sulle lunghezze.",
+    "Spazzola partendo dalle punte e risali verso la radice: meno nodi e meno rotture.",
+    "I cappelli di lana sfregano e creano elettricità statica: se puoi, scegli cappelli foderati in seta o raso.",
+    "Capelli che si caricano di elettricità? Una goccia di siero o olio sulle lunghezze e un pettine in legno o carbonio.",
+    "Dormi con una federa di seta o raso: riduce crespo e rotture durante la notte.",
+    "Non serve lavarli ogni giorno: quanti lavaggi a settimana dipende dal tipo di capello e dalla cute.",
+    "Taglia le punte ogni 8–12 settimane circa: le doppie punte non si riparano, si tolgono.",
+    "Chiudi con un ultimo sciacquo di acqua fresca: aiuta le lunghezze a risultare più lucide.",
+    "Shampoo sulla cute, balsamo solo su lunghezze e punte: così i capelli non si appesantiscono.",
+    "Con il gelo i capelli bagnati diventano fragili: asciugali prima di uscire.",
+    "Cute secca o che prude in inverno? Usa uno shampoo delicato e, se il fastidio resta, chiedi un parere a un professionista.",
+    "Con il phon tienilo a circa 15 cm dai capelli e usa una temperatura media.",
+    "Onde morbide senza calore: la sera prima fai una treccia sui capelli quasi asciutti e sciogli al mattino.",
+    "Per i raccolti scegli elastici morbidi o scrunchie in seta: gli elastici stretti spezzano i capelli.",
+    "Lacca e spray fissanti vanno spruzzati a circa 25 cm; la sera spazzola bene e lava via i residui.",
+    "Durante lo shampoo massaggia la cute con i polpastrelli per un paio di minuti: pulisce meglio e rilassa.",
+    "Capelli colorati: shampoo delicato e acqua non troppo calda aiutano il colore a durare di più.",
+    "Poche gocce di olio sulle punte asciutte danno lucentezza; con i capelli fini usane pochissimo.",
+    "Da bagnati i capelli sono più delicati: districali con un pettine a denti larghi e con il balsamo addosso.",
+    "Domani è la Vigilia: fai oggi una maschera nutriente, così i capelli saranno morbidi e lucidi per le feste.",
+    "Buona Vigilia! Capelli sani stanno bene con ogni acconciatura: idratazione, delicatezza e punte curate. Auguri da A&S beauty Hair 🎁"
+  ];
+  function load(k,d){try{var v=localStorage.getItem('asbh:'+k);return v?JSON.parse(v):d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem('asbh:'+k,JSON.stringify(v))}catch(e){}}
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  var profiles=load('profiles',[]),cur=load('current',null);
+  var now=new Date(),inDec=now.getMonth()===11,today=now.getDate();
+  var doors=document.getElementById('doors'),note=document.getElementById('advNote'),acct=document.getElementById('acct');
+  var tipDlg=document.getElementById('tipDlg'),acctDlg=document.getElementById('acctDlg');
+  function me(){for(var i=0;i<profiles.length;i++)if(profiles[i].id===cur)return profiles[i];return null}
+  function pkey(){return 'open:'+(me()?cur:'guest')}
+
+  function renderNote(){
+    var t;
+    if(inDec){t=today>24?'Tutte le caselle sono aperte. Buone feste!':'Oggi è il '+today+' dicembre: puoi aprire le caselle fino al '+today+'.'}
+    else if(now.getMonth()===10){var n=Math.ceil((new Date(now.getFullYear(),11,1)-now)/864e5);t='Il calendario si apre il 1° dicembre'+(n===1?': manca 1 giorno.':': mancano '+n+' giorni.')}
+    else{t='Il calendario funziona solo a dicembre. Torna dal 1° dicembre!'}
+    note.textContent=t+' Ogni giorno un consiglio per i tuoi capelli.';
+  }
+  function renderDoors(){
+    var op=load(pkey(),[]);doors.textContent='';
+    for(var n=1;n<=24;n++){(function(n){
+      var ok=inDec&&n<=today,isOpen=op.indexOf(n)>-1,b=el('button','door'+(isOpen?' open':''),String(n));
+      b.type='button';b.disabled=!ok;
+      b.setAttribute('aria-label',ok?'Apri la casella '+n:'Casella '+n+', non ancora disponibile');
+      if(isOpen)b.appendChild(el('small',null,'✓'));
+      b.addEventListener('click',function(){
+        var o=load(pkey(),[]);
+        if(o.indexOf(n)<0){o.push(n);save(pkey(),o);b.classList.add('open');b.appendChild(el('small',null,'✓'))}
+        document.getElementById('tipNum').textContent=String(n);
+        document.getElementById('tipText').textContent=TIPS[n-1];
+        tipDlg.showModal();
+      });
+      doors.appendChild(b);
+    })(n)}
+  }
+  function renderAcct(){
+    acct.textContent='';var m=me();
+    if(m){
+      acct.appendChild(el('span',null,'Ciao, '+m.name));
+      var o=el('button','btn2','Esci');o.type='button';
+      o.onclick=function(){cur=null;save('current',null);renderAcct();renderDoors()};
+      acct.appendChild(o);
+    }else{
+      var c=el('button','btn2','Crea account');c.type='button';c.onclick=openAcct;acct.appendChild(c);
+      if(profiles.length){var a=el('button','btn2','Accedi');a.type='button';a.onclick=openAcct;acct.appendChild(a)}
+    }
+  }
+  function openAcct(){
+    var ex=document.getElementById('existing'),pl=document.getElementById('plist');
+    pl.textContent='';ex.hidden=!profiles.length;
+    profiles.forEach(function(p){
+      var li=el('li'),b=el('button','btn2','Accedi come '+p.name);b.type='button';b.style.width='100%';
+      b.onclick=function(){cur=p.id;save('current',cur);acctDlg.close();renderAcct();renderDoors()};
+      li.appendChild(b);pl.appendChild(li);
+    });
+    acctDlg.showModal();
+  }
+  document.getElementById('newForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target,name=f.n.value.trim();if(!name)return;
+    var p={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),name:name,email:f.e.value.trim()};
+    profiles.push(p);save('profiles',profiles);cur=p.id;save('current',cur);
+    f.reset();acctDlg.close();renderAcct();renderDoors();
+  });
+  document.getElementById('tipClose').onclick=function(){tipDlg.close()};
+  document.getElementById('acctClose').onclick=function(){acctDlg.close()};
+  renderNote();renderDoors();renderAcct();
+})();
+</script>
+</body>
+</html>
