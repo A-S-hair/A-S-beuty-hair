@@ -100,8 +100,8 @@ a{color:inherit}
 .grid{display:grid;gap:1rem;grid-template-columns:1fr}
 @media(min-width:960px){
   .grid{gap:1.25rem;grid-template-columns:repeat(4,1fr);
-    grid-template-areas:"hero hero hero tips" "hero hero hero how" "alice samantha faq faq" "steps steps faq faq" "avvento avvento avvento avvento" "join join join join"}
-  #hero{grid-area:hero}#avvento{grid-area:avvento}#how{grid-area:how}#faq{grid-area:faq}#tips{grid-area:tips}#alice{grid-area:alice}#samantha{grid-area:samantha}#steps{grid-area:steps}#join{grid-area:join}
+    grid-template-areas:"hero hero hero tips" "hero hero hero how" "alice samantha faq faq" "steps steps faq faq" "avvento avvento avvento avvento" "download download download download" "join join join join"}
+  #hero{grid-area:hero}#avvento{grid-area:avvento}#how{grid-area:how}#faq{grid-area:faq}#tips{grid-area:tips}#alice{grid-area:alice}#samantha{grid-area:samantha}#steps{grid-area:steps}#download{grid-area:download}#join{grid-area:join}
 }
 .tile{padding:1.6rem}
 .label{margin:0 0 .75rem;font-weight:600;font-size:.95rem;color:var(--soft)}
@@ -133,6 +133,15 @@ a{color:inherit}
 #steps ol{margin:0;padding:0;list-style:none;display:grid;gap:.8rem;counter-reset:s}
 #steps li{counter-increment:s;display:flex;gap:.8rem;align-items:center}
 #steps li::before{content:counter(s);flex:none;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;font:400 1.1rem var(--serif);background:var(--g1);box-shadow:inset 0 1px 0 var(--edge)}
+
+#download{padding:1.8rem}
+.dl-head h2{font:400 clamp(2rem,4.5vw,3.4rem)/1 var(--serif);margin:0}
+.dl-note{margin:.5rem 0 1.4rem;color:var(--soft);max-width:44rem}
+.dl-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.dl-card{display:flex;flex-direction:column;justify-content:space-between;gap:1rem;padding:1.25rem;border-radius:22px;border:1px solid var(--edge2);background:linear-gradient(140deg,var(--g1),var(--g2));box-shadow:inset 0 1.5px 0 var(--edge),0 10px 20px -12px var(--shadow)}
+.dl-plat{font:400 1.65rem/1.1 var(--serif);margin:0 0 .25rem}
+.dl-file{margin:0;color:var(--soft);font-size:.92rem;word-break:break-word}
+
 #join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;padding:2.2rem}
 #join h2{font:400 clamp(2.2rem,5vw,4rem)/1 var(--serif);margin:0;max-width:14ch}
 
@@ -175,6 +184,7 @@ dialog input{display:block;width:100%;margin-top:.35rem;padding:.8rem 1rem;borde
       <a href="#avvento">Calendario</a>
       <a href="#faq">Domande</a>
       <a href="#steps">Come iscriversi</a>
+      <a href="#download">Scarica Social</a>
       <a href="#join">Iscriviti</a>
     </nav>
     <div class="emoji" aria-hidden="true">❄️⛄🎄🎅🎁</div>
@@ -242,6 +252,37 @@ dialog input{display:block;width:100%;margin-top:.35rem;padding:.8rem 1rem;borde
         <div class="acct" id="acct"></div>
       </div>
       <div class="doors" id="doors"></div>
+    </section>
+
+    <section class="tile glass" id="download">
+      <div class="dl-head">
+        <p class="label">Applicazione</p>
+        <h2>Scarica Social</h2>
+        <p class="dl-note">Scegli la versione adatta al tuo dispositivo per scaricare A&amp;S Social.</p>
+      </div>
+      <div class="dl-grid">
+        <div class="dl-card">
+          <div>
+            <h3 class="dl-plat">Android</h3>
+            <p class="dl-file">AS-Social-viewer.apk</p>
+          </div>
+          <a class="btn" href="https://github.com/A-S-hair/A-S-Social-web/releases/download/1/AS-Social-viewer.apk" target="_blank" rel="noopener">Scarica per Android</a>
+        </div>
+        <div class="dl-card">
+          <div>
+            <h3 class="dl-plat">Linux</h3>
+            <p class="dl-file">AS-Social-1.0.0-x86_64.AppImage</p>
+          </div>
+          <a class="btn" href="https://github.com/A-S-hair/A-S-Social-web/releases/download/1/AS-Social-1.0.0-x86_64.AppImage" target="_blank" rel="noopener">Scarica per Linux</a>
+        </div>
+        <div class="dl-card">
+          <div>
+            <h3 class="dl-plat">Windows</h3>
+            <p class="dl-file">AS-Social-Windows-portable.zip</p>
+          </div>
+          <a class="btn" href="https://github.com/A-S-hair/A-S-Social-web/releases/download/1/AS-Social-Windows-portable.zip" target="_blank" rel="noopener">Scarica per Windows</a>
+        </div>
+      </div>
     </section>
 
     <section class="tile glass" id="join">
